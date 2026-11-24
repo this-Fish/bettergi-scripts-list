@@ -1,10 +1,10 @@
 {
-  "time": "20261124055820",
+  "time": "20261124202934",
   "url": "https://github.com/babalae/bettergi-scripts-list/archive/refs/heads/main.zip",
   "file": "repo.json",
   "build": {
     "version": 1,
-    "sourceCommit": "fdd87a9ef895d2d523c8ff6960665d1e7685262e"
+    "sourceCommit": "7900a4659f43df705fe717479baf81eb00bfb2b5"
   },
   "indexes": [
     {
@@ -9324,6 +9324,89 @@
                           "lastUpdated": "2026-04-15 19:52:58"
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "name": "凝月泪滴",
+                  "type": "directory",
+                  "children": [
+                    {
+                      "name": "01-凝月泪滴-伊比尼伯龙之眼-21个.json",
+                      "type": "file",
+                      "version": "1.0",
+                      "author": "烤鱼",
+                      "authors": [
+                        {
+                          "name": "烤鱼"
+                        }
+                      ],
+                      "description": "带盾，途径两个怪",
+                      "tags": [
+                        "bgi≥0.67.0",
+                        "地方特产",
+                        "挪德卡莱",
+                        "凝月泪滴"
+                      ],
+                      "lastUpdated": "2026-11-24 12:23:20"
+                    },
+                    {
+                      "name": "02-凝月泪滴-伊比尼伯龙之眼-6个.json",
+                      "type": "file",
+                      "version": "1.0",
+                      "author": "烤鱼",
+                      "authors": [
+                        {
+                          "name": "烤鱼"
+                        }
+                      ],
+                      "description": "",
+                      "tags": [
+                        "bgi≥0.67.0",
+                        "地方特产",
+                        "挪德卡莱",
+                        "凝月泪滴"
+                      ],
+                      "lastUpdated": "2026-11-24 12:23:20"
+                    },
+                    {
+                      "name": "03-凝月泪滴-伊比尼伯龙之眼-13个.json",
+                      "type": "file",
+                      "version": "1.0",
+                      "author": "烤鱼",
+                      "authors": [
+                        {
+                          "name": "烤鱼"
+                        }
+                      ],
+                      "description": "",
+                      "tags": [
+                        "bgi≥0.67.0",
+                        "地方特产",
+                        "挪德卡莱",
+                        "凝月泪滴",
+                        "有攀爬"
+                      ],
+                      "lastUpdated": "2026-11-24 12:23:20"
+                    },
+                    {
+                      "name": "04-凝月泪滴-古月风暴研究所-7个.json",
+                      "type": "file",
+                      "version": "1.0",
+                      "author": "烤鱼",
+                      "authors": [
+                        {
+                          "name": "烤鱼"
+                        }
+                      ],
+                      "description": "",
+                      "tags": [
+                        "bgi≥0.67.0",
+                        "地方特产",
+                        "挪德卡莱",
+                        "凝月泪滴"
+                      ],
+                      "lastUpdated": "2026-11-24 12:23:20"
                     }
                   ]
                 },
@@ -19020,13 +19103,13 @@
                       ],
                       "description": "",
                       "tags": [
-                        "bgi≥0.52.0",
+                        "bgi≥0.67.0",
                         "地方特产",
                         "至冬",
                         "析晶褶伞",
                         "有攀爬"
                       ],
-                      "lastUpdated": "2026-11-14 14:58:00"
+                      "lastUpdated": "2026-11-24 20:25:47"
                     },
                     {
                       "name": "02-析晶褶伞-晶树溶洞南-28个.json",
@@ -19041,13 +19124,13 @@
                       ],
                       "description": "",
                       "tags": [
-                        "bgi≥0.52.0",
+                        "bgi≥0.67.0",
                         "地方特产",
                         "至冬",
                         "析晶褶伞",
                         "有攀爬"
                       ],
-                      "lastUpdated": "2026-11-14 14:58:00"
+                      "lastUpdated": "2026-11-24 20:25:47"
                     }
                   ]
                 },
@@ -35788,6 +35871,310 @@
               "name": "深渊法师",
               "type": "directory",
               "children": [
+                {
+                  "name": "01-深渊法师-茶泥黑渊-1个-火.json",
+                  "type": "file",
+                  "version": "1.0",
+                  "author": "烤鱼",
+                  "authors": [
+                    {
+                      "name": "烤鱼"
+                    }
+                  ],
+                  "description": "",
+                  "tags": [
+                    "bgi≥0.52.0",
+                    "敌人与魔物",
+                    "深渊法师",
+                    "战斗"
+                  ],
+                  "lastUpdated": "2026-11-24 12:11:53"
+                },
+                {
+                  "name": "02-深渊法师-阻勒隘-1个-火.json",
+                  "type": "file",
+                  "version": "1.0",
+                  "author": "烤鱼",
+                  "authors": [
+                    {
+                      "name": "烤鱼"
+                    }
+                  ],
+                  "description": "",
+                  "tags": [
+                    "bgi≥0.52.0",
+                    "敌人与魔物",
+                    "深渊法师",
+                    "战斗"
+                  ],
+                  "lastUpdated": "2026-11-24 12:11:53"
+                },
+                {
+                  "name": "03-深渊法师-三运河之地-3个-火（沙暴）.json",
+                  "type": "file",
+                  "version": "1.0",
+                  "author": "烤鱼",
+                  "authors": [
+                    {
+                      "name": "烤鱼"
+                    }
+                  ],
+                  "description": "",
+                  "tags": [
+                    "bgi≥0.52.0",
+                    "敌人与魔物",
+                    "深渊法师",
+                    "战斗"
+                  ],
+                  "lastUpdated": "2026-11-24 12:11:53"
+                },
+                {
+                  "name": "04-深渊法师-亡者狭廊-1个-火（沙暴）.json",
+                  "type": "file",
+                  "version": "1.0",
+                  "author": "烤鱼",
+                  "authors": [
+                    {
+                      "name": "烤鱼"
+                    }
+                  ],
+                  "description": "",
+                  "tags": [
+                    "bgi≥0.52.0",
+                    "敌人与魔物",
+                    "深渊法师",
+                    "战斗"
+                  ],
+                  "lastUpdated": "2026-11-24 12:11:53"
+                },
+                {
+                  "name": "05-深渊法师-亡者之城-1个-火.json",
+                  "type": "file",
+                  "version": "1.0",
+                  "author": "烤鱼",
+                  "authors": [
+                    {
+                      "name": "烤鱼"
+                    }
+                  ],
+                  "description": "",
+                  "tags": [
+                    "bgi≥0.52.0",
+                    "敌人与魔物",
+                    "深渊法师",
+                    "战斗"
+                  ],
+                  "lastUpdated": "2026-11-24 12:11:53"
+                },
+                {
+                  "name": "06-深渊法师-二净甸-1个-火.json",
+                  "type": "file",
+                  "version": "1.0",
+                  "author": "烤鱼",
+                  "authors": [
+                    {
+                      "name": "烤鱼"
+                    }
+                  ],
+                  "description": "",
+                  "tags": [
+                    "bgi≥0.52.0",
+                    "敌人与魔物",
+                    "深渊法师",
+                    "战斗"
+                  ],
+                  "lastUpdated": "2026-11-24 12:11:53"
+                },
+                {
+                  "name": "07-深渊法师-沉玉谷-4个-冰火雷丘.json",
+                  "type": "file",
+                  "version": "1.0",
+                  "author": "烤鱼",
+                  "authors": [
+                    {
+                      "name": "烤鱼"
+                    }
+                  ],
+                  "description": "",
+                  "tags": [
+                    "bgi≥0.52.0",
+                    "敌人与魔物",
+                    "深渊法师",
+                    "战斗"
+                  ],
+                  "lastUpdated": "2026-11-24 12:11:53"
+                },
+                {
+                  "name": "08-深渊法师-鹤观-4个-火雷.json",
+                  "type": "file",
+                  "version": "1.0",
+                  "author": "烤鱼",
+                  "authors": [
+                    {
+                      "name": "烤鱼"
+                    }
+                  ],
+                  "description": "",
+                  "tags": [
+                    "bgi≥0.52.0",
+                    "敌人与魔物",
+                    "深渊法师",
+                    "战斗"
+                  ],
+                  "lastUpdated": "2026-11-24 12:11:53"
+                },
+                {
+                  "name": "09-深渊法师-蛇心之地南岛-1个-火.json",
+                  "type": "file",
+                  "version": "1.0",
+                  "author": "烤鱼",
+                  "authors": [
+                    {
+                      "name": "烤鱼"
+                    }
+                  ],
+                  "description": "",
+                  "tags": [
+                    "bgi≥0.52.0",
+                    "敌人与魔物",
+                    "深渊法师",
+                    "战斗"
+                  ],
+                  "lastUpdated": "2026-11-24 12:11:53"
+                },
+                {
+                  "name": "10-深渊法师-蛇心之地东-1个-雷.json",
+                  "type": "file",
+                  "version": "1.0",
+                  "author": "烤鱼",
+                  "authors": [
+                    {
+                      "name": "烤鱼"
+                    }
+                  ],
+                  "description": "",
+                  "tags": [
+                    "bgi≥0.52.0",
+                    "敌人与魔物",
+                    "深渊法师",
+                    "战斗"
+                  ],
+                  "lastUpdated": "2026-11-24 12:11:53"
+                },
+                {
+                  "name": "11-深渊法师-大日御舆西-1个-火.json",
+                  "type": "file",
+                  "version": "1.0",
+                  "author": "烤鱼",
+                  "authors": [
+                    {
+                      "name": "烤鱼"
+                    }
+                  ],
+                  "description": "",
+                  "tags": [
+                    "bgi≥0.52.0",
+                    "敌人与魔物",
+                    "深渊法师",
+                    "战斗"
+                  ],
+                  "lastUpdated": "2026-11-24 12:11:53"
+                },
+                {
+                  "name": "12-深渊法师-大日御舆西北-1个-火.json",
+                  "type": "file",
+                  "version": "1.0",
+                  "author": "烤鱼",
+                  "authors": [
+                    {
+                      "name": "烤鱼"
+                    }
+                  ],
+                  "description": "",
+                  "tags": [
+                    "bgi≥0.52.0",
+                    "敌人与魔物",
+                    "深渊法师",
+                    "战斗"
+                  ],
+                  "lastUpdated": "2026-11-24 12:11:53"
+                },
+                {
+                  "name": "13-深渊法师-大日御舆东-2个-火雷.json",
+                  "type": "file",
+                  "version": "1.0",
+                  "author": "烤鱼",
+                  "authors": [
+                    {
+                      "name": "烤鱼"
+                    }
+                  ],
+                  "description": "",
+                  "tags": [
+                    "bgi≥0.52.0",
+                    "敌人与魔物",
+                    "深渊法师",
+                    "战斗"
+                  ],
+                  "lastUpdated": "2026-11-24 12:11:53"
+                },
+                {
+                  "name": "14-深渊法师-巨渊主矿区-1个-火.json",
+                  "type": "file",
+                  "version": "1.0",
+                  "author": "烤鱼",
+                  "authors": [
+                    {
+                      "name": "烤鱼"
+                    }
+                  ],
+                  "description": "",
+                  "tags": [
+                    "bgi≥0.52.0",
+                    "敌人与魔物",
+                    "深渊法师",
+                    "战斗"
+                  ],
+                  "lastUpdated": "2026-11-24 12:11:53"
+                },
+                {
+                  "name": "15-深渊法师-崎岖石厅-3个-火雷水.json",
+                  "type": "file",
+                  "version": "1.0",
+                  "author": "烤鱼",
+                  "authors": [
+                    {
+                      "name": "烤鱼"
+                    }
+                  ],
+                  "description": "",
+                  "tags": [
+                    "bgi≥0.52.0",
+                    "敌人与魔物",
+                    "深渊法师",
+                    "战斗"
+                  ],
+                  "lastUpdated": "2026-11-24 12:11:53"
+                },
+                {
+                  "name": "16-深渊法师-荧光狭道西-2个-冰雷.json",
+                  "type": "file",
+                  "version": "1.0",
+                  "author": "烤鱼",
+                  "authors": [
+                    {
+                      "name": "烤鱼"
+                    }
+                  ],
+                  "description": "",
+                  "tags": [
+                    "bgi≥0.52.0",
+                    "敌人与魔物",
+                    "深渊法师",
+                    "战斗"
+                  ],
+                  "lastUpdated": "2026-11-24 12:11:53"
+                },
                 {
                   "name": "深渊法师_千风神殿左下_1个.json",
                   "type": "file",
@@ -64792,11 +65179,11 @@
                   ],
                   "description": "",
                   "tags": [
-                    "bgi≥0.52.0",
+                    "bgi≥0.67.0",
                     "食材与炼金",
                     "冰星果"
                   ],
-                  "lastUpdated": "2026-11-14 14:58:00"
+                  "lastUpdated": "2026-11-24 20:25:47"
                 },
                 {
                   "name": "02-冰星果-凝露镇东北冰原-9个.json",
@@ -64811,11 +65198,11 @@
                   ],
                   "description": "",
                   "tags": [
-                    "bgi≥0.52.0",
+                    "bgi≥0.67.0",
                     "食材与炼金",
                     "冰星果"
                   ],
-                  "lastUpdated": "2026-11-14 14:58:00"
+                  "lastUpdated": "2026-11-24 20:25:47"
                 },
                 {
                   "name": "03-冰星果-凝露镇东海岸-15个.json",
@@ -64830,11 +65217,11 @@
                   ],
                   "description": "",
                   "tags": [
-                    "bgi≥0.52.0",
+                    "bgi≥0.67.0",
                     "食材与炼金",
                     "冰星果"
                   ],
-                  "lastUpdated": "2026-11-14 14:58:00"
+                  "lastUpdated": "2026-11-24 20:25:47"
                 },
                 {
                   "name": "04-冰星果-嵌合翼骏狮东-18个.json",
@@ -64849,11 +65236,11 @@
                   ],
                   "description": "",
                   "tags": [
-                    "bgi≥0.52.0",
+                    "bgi≥0.67.0",
                     "食材与炼金",
                     "冰星果"
                   ],
-                  "lastUpdated": "2026-11-14 14:58:00"
+                  "lastUpdated": "2026-11-24 20:25:47"
                 },
                 {
                   "name": "05-冰星果-曙光车站西南-33个.json",
@@ -64868,11 +65255,11 @@
                   ],
                   "description": "",
                   "tags": [
-                    "bgi≥0.52.0",
+                    "bgi≥0.67.0",
                     "食材与炼金",
                     "冰星果"
                   ],
-                  "lastUpdated": "2026-11-14 14:58:00"
+                  "lastUpdated": "2026-11-24 20:25:47"
                 },
                 {
                   "name": "06-冰星果-曙光车站东北-12个.json",
@@ -64887,11 +65274,11 @@
                   ],
                   "description": "",
                   "tags": [
-                    "bgi≥0.52.0",
+                    "bgi≥0.67.0",
                     "食材与炼金",
                     "冰星果"
                   ],
-                  "lastUpdated": "2026-11-14 14:58:00"
+                  "lastUpdated": "2026-11-24 20:25:47"
                 },
                 {
                   "name": "07-冰星果-焰羽谷神像西-8个.json",
@@ -64906,11 +65293,11 @@
                   ],
                   "description": "",
                   "tags": [
-                    "bgi≥0.52.0",
+                    "bgi≥0.67.0",
                     "食材与炼金",
                     "冰星果"
                   ],
-                  "lastUpdated": "2026-11-14 14:58:00"
+                  "lastUpdated": "2026-11-24 20:25:47"
                 },
                 {
                   "name": "08-冰星果-焰羽谷神像东-24个.json",
@@ -64925,11 +65312,11 @@
                   ],
                   "description": "",
                   "tags": [
-                    "bgi≥0.52.0",
+                    "bgi≥0.67.0",
                     "食材与炼金",
                     "冰星果"
                   ],
-                  "lastUpdated": "2026-11-14 14:58:00"
+                  "lastUpdated": "2026-11-24 20:25:47"
                 },
                 {
                   "name": "09-冰星果-逆悬的冰河西-6个.json",
@@ -64944,11 +65331,11 @@
                   ],
                   "description": "",
                   "tags": [
-                    "bgi≥0.52.0",
+                    "bgi≥0.67.0",
                     "食材与炼金",
                     "冰星果"
                   ],
-                  "lastUpdated": "2026-11-14 14:58:00"
+                  "lastUpdated": "2026-11-24 20:25:47"
                 },
                 {
                   "name": "10-冰星果-逆悬的冰河东南-10个.json",
@@ -64963,11 +65350,11 @@
                   ],
                   "description": "",
                   "tags": [
-                    "bgi≥0.52.0",
+                    "bgi≥0.67.0",
                     "食材与炼金",
                     "冰星果"
                   ],
-                  "lastUpdated": "2026-11-14 14:58:00"
+                  "lastUpdated": "2026-11-24 20:25:47"
                 },
                 {
                   "name": "11-冰星果-妄念的创痕西-9个.json",
@@ -64982,12 +65369,12 @@
                   ],
                   "description": "",
                   "tags": [
-                    "bgi≥0.52.0",
+                    "bgi≥0.67.0",
                     "食材与炼金",
                     "冰星果",
                     "有攀爬"
                   ],
-                  "lastUpdated": "2026-11-14 14:58:00"
+                  "lastUpdated": "2026-11-24 20:25:47"
                 },
                 {
                   "name": "12-冰星果-妄念的创痕南-36个.json",
@@ -65002,12 +65389,12 @@
                   ],
                   "description": "",
                   "tags": [
-                    "bgi≥0.52.0",
+                    "bgi≥0.67.0",
                     "食材与炼金",
                     "冰星果",
                     "有攀爬"
                   ],
-                  "lastUpdated": "2026-11-14 14:58:00"
+                  "lastUpdated": "2026-11-24 20:25:47"
                 }
               ]
             },
@@ -68410,11 +68797,11 @@
                   ],
                   "description": "",
                   "tags": [
-                    "bgi≥0.52.0",
+                    "bgi≥0.67.0",
                     "食材与炼金",
                     "幽光萤石"
                   ],
-                  "lastUpdated": "2026-11-14 14:58:00"
+                  "lastUpdated": "2026-11-24 20:25:47"
                 },
                 {
                   "name": "02-幽光萤石-至冬-逆悬的冰河东南-4个.json",
@@ -68429,12 +68816,12 @@
                   ],
                   "description": "",
                   "tags": [
-                    "bgi≥0.52.0",
+                    "bgi≥0.67.0",
                     "食材与炼金",
                     "幽光萤石",
                     "有攀爬"
                   ],
-                  "lastUpdated": "2026-11-14 14:58:00"
+                  "lastUpdated": "2026-11-24 20:25:47"
                 },
                 {
                   "name": "03-幽光萤石-至冬-焰羽谷神像-7个.json",
@@ -68449,11 +68836,11 @@
                   ],
                   "description": "",
                   "tags": [
-                    "bgi≥0.52.0",
+                    "bgi≥0.67.0",
                     "食材与炼金",
                     "幽光萤石"
                   ],
-                  "lastUpdated": "2026-11-14 14:58:00"
+                  "lastUpdated": "2026-11-24 20:25:47"
                 },
                 {
                   "name": "04-幽光萤石-至冬-彩冰镇西南-5个.json",
@@ -68468,11 +68855,11 @@
                   ],
                   "description": "",
                   "tags": [
-                    "bgi≥0.52.0",
+                    "bgi≥0.67.0",
                     "食材与炼金",
                     "幽光萤石"
                   ],
-                  "lastUpdated": "2026-11-14 14:58:00"
+                  "lastUpdated": "2026-11-24 20:25:47"
                 }
               ]
             },
@@ -91245,7 +91632,7 @@
                     {
                       "name": "02-禽肉-纳塔-奥奇卡纳塔西-2肉x5.json",
                       "type": "file",
-                      "version": "1.1",
+                      "version": "1.2",
                       "author": "磐宋",
                       "authors": [
                         {
@@ -91261,7 +91648,7 @@
                         "绒翼龙",
                         "有日志"
                       ],
-                      "lastUpdated": "2026-10-07 15:21:40"
+                      "lastUpdated": "2026-11-24 12:10:54"
                     },
                     {
                       "name": "03-禽肉-纳塔-烟谜主西北-2肉x2.json",
@@ -91434,121 +91821,133 @@
               "type": "directory",
               "children": [
                 {
-                  "name": "01-笼酸浆-特普洛绿洲西南-30个.json",
-                  "type": "file",
-                  "version": "1.0",
-                  "author": "汐",
-                  "authors": [
+                  "name": "笼酸浆@不瘦五十斤不改名",
+                  "type": "directory",
+                  "children": [
                     {
-                      "name": "汐",
-                      "link": "https://github.com/jiegedabaobei"
+                      "name": "01-笼酸浆-至冬-特普洛绿洲-25个.json",
+                      "type": "file",
+                      "version": "1.0",
+                      "author": "不瘦五十斤不改名",
+                      "authors": [
+                        {
+                          "name": "不瘦五十斤不改名",
+                          "link": "https://github.com/PanZic"
+                        }
+                      ],
+                      "description": "",
+                      "tags": [
+                        "bgi≥0.67.0",
+                        "食材与炼金",
+                        "笼酸浆"
+                      ],
+                      "lastUpdated": "2026-11-24 13:05:10"
+                    },
+                    {
+                      "name": "02-笼酸浆-至冬-特普洛绿洲-22个.json",
+                      "type": "file",
+                      "version": "1.0",
+                      "author": "不瘦五十斤不改名",
+                      "authors": [
+                        {
+                          "name": "不瘦五十斤不改名",
+                          "link": "https://github.com/PanZic"
+                        }
+                      ],
+                      "description": "",
+                      "tags": [
+                        "bgi≥0.67.0",
+                        "食材与炼金",
+                        "笼酸浆"
+                      ],
+                      "lastUpdated": "2026-11-24 13:05:10"
+                    },
+                    {
+                      "name": "03-笼酸浆-至冬-特普洛绿洲-35个.json",
+                      "type": "file",
+                      "version": "1.0",
+                      "author": "不瘦五十斤不改名",
+                      "authors": [
+                        {
+                          "name": "不瘦五十斤不改名",
+                          "link": "https://github.com/PanZic"
+                        }
+                      ],
+                      "description": "",
+                      "tags": [
+                        "bgi≥0.67.0",
+                        "食材与炼金",
+                        "笼酸浆"
+                      ],
+                      "lastUpdated": "2026-11-24 13:05:10"
                     }
-                  ],
-                  "description": "",
-                  "tags": [
-                    "bgi≥0.52.0",
-                    "食材与炼金",
-                    "笼酸浆",
-                    "有攀爬"
-                  ],
-                  "lastUpdated": "2026-11-14 14:58:00"
+                  ]
                 },
                 {
-                  "name": "01-笼酸浆-至冬-特普洛绿洲-25个.json",
-                  "type": "file",
-                  "version": "1.0",
-                  "author": "不瘦五十斤不改名",
-                  "authors": [
+                  "name": "笼酸浆@汐",
+                  "type": "directory",
+                  "children": [
                     {
-                      "name": "不瘦五十斤不改名",
-                      "link": "https://github.com/PanZic"
-                    }
-                  ],
-                  "description": "",
-                  "tags": [
-                    "bgi≥0.67.0",
-                    "食材与炼金",
-                    "笼酸浆"
-                  ],
-                  "lastUpdated": "2026-11-15 01:18:42"
-                },
-                {
-                  "name": "02-笼酸浆-特普洛绿洲神像北-35个.json",
-                  "type": "file",
-                  "version": "1.0",
-                  "author": "汐",
-                  "authors": [
+                      "name": "01-笼酸浆-特普洛绿洲西南-30个.json",
+                      "type": "file",
+                      "version": "1.0",
+                      "author": "汐",
+                      "authors": [
+                        {
+                          "name": "汐",
+                          "link": "https://github.com/jiegedabaobei"
+                        }
+                      ],
+                      "description": "",
+                      "tags": [
+                        "bgi≥0.67.0",
+                        "食材与炼金",
+                        "笼酸浆",
+                        "有攀爬"
+                      ],
+                      "lastUpdated": "2026-11-24 20:25:47"
+                    },
                     {
-                      "name": "汐",
-                      "link": "https://github.com/jiegedabaobei"
-                    }
-                  ],
-                  "description": "",
-                  "tags": [
-                    "bgi≥0.52.0",
-                    "食材与炼金",
-                    "笼酸浆",
-                    "有攀爬"
-                  ],
-                  "lastUpdated": "2026-11-14 14:58:00"
-                },
-                {
-                  "name": "02-笼酸浆-至冬-特普洛绿洲-22个.json",
-                  "type": "file",
-                  "version": "1.0",
-                  "author": "不瘦五十斤不改名",
-                  "authors": [
+                      "name": "02-笼酸浆-特普洛绿洲神像北-35个.json",
+                      "type": "file",
+                      "version": "1.0",
+                      "author": "汐",
+                      "authors": [
+                        {
+                          "name": "汐",
+                          "link": "https://github.com/jiegedabaobei"
+                        }
+                      ],
+                      "description": "",
+                      "tags": [
+                        "bgi≥0.67.0",
+                        "食材与炼金",
+                        "笼酸浆",
+                        "有攀爬"
+                      ],
+                      "lastUpdated": "2026-11-24 20:25:47"
+                    },
                     {
-                      "name": "不瘦五十斤不改名",
-                      "link": "https://github.com/PanZic"
+                      "name": "03-笼酸浆-特普洛绿洲神像北-22个.json",
+                      "type": "file",
+                      "version": "1.0",
+                      "author": "汐",
+                      "authors": [
+                        {
+                          "name": "汐",
+                          "link": "https://github.com/jiegedabaobei"
+                        }
+                      ],
+                      "description": "",
+                      "tags": [
+                        "bgi≥0.67.0",
+                        "食材与炼金",
+                        "笼酸浆",
+                        "有攀爬"
+                      ],
+                      "lastUpdated": "2026-11-24 20:25:47"
                     }
-                  ],
-                  "description": "",
-                  "tags": [
-                    "bgi≥0.67.0",
-                    "食材与炼金",
-                    "笼酸浆"
-                  ],
-                  "lastUpdated": "2026-11-15 01:18:42"
-                },
-                {
-                  "name": "03-笼酸浆-特普洛绿洲神像北-22个.json",
-                  "type": "file",
-                  "version": "1.0",
-                  "author": "汐",
-                  "authors": [
-                    {
-                      "name": "汐",
-                      "link": "https://github.com/jiegedabaobei"
-                    }
-                  ],
-                  "description": "",
-                  "tags": [
-                    "bgi≥0.52.0",
-                    "食材与炼金",
-                    "笼酸浆",
-                    "有攀爬"
-                  ],
-                  "lastUpdated": "2026-11-14 14:58:00"
-                },
-                {
-                  "name": "03-笼酸浆-至冬-特普洛绿洲-35个.json",
-                  "type": "file",
-                  "version": "1.0",
-                  "author": "不瘦五十斤不改名",
-                  "authors": [
-                    {
-                      "name": "不瘦五十斤不改名",
-                      "link": "https://github.com/PanZic"
-                    }
-                  ],
-                  "description": "",
-                  "tags": [
-                    "bgi≥0.67.0",
-                    "食材与炼金",
-                    "笼酸浆"
-                  ],
-                  "lastUpdated": "2026-11-15 01:18:42"
+                  ]
                 }
               ]
             },
@@ -113977,7 +114376,7 @@
         {
           "name": "背包材料统计",
           "type": "directory",
-          "version": "2.68.3",
+          "version": "2.68.4",
           "author": "吉吉喵",
           "authors": [
             {
@@ -113989,7 +114388,7 @@
           "tags": [
             "bgi≥0.55"
           ],
-          "lastUpdated": "2026-08-29 14:19:47"
+          "lastUpdated": "2026-11-24 11:54:47"
         },
         {
           "name": "自动寻怪-手动战斗",
