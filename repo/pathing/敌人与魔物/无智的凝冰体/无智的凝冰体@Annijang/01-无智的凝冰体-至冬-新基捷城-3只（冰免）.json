@@ -2,139 +2,138 @@
   "info": {
     "authors": [
       {
-        "links": "https://github.com/ddaodan",
-        "name": "ddaodan"
+        "links": "https://github.com/Annijang",
+        "name": "Annijang"
       }
     ],
-    "bgi_version": "0.66.2",
+    "bgi_version": "0.67.0",
     "description": "",
     "enable_monster_loot_split": false,
-    "last_modified_time": 1792832978776,
-    "map_match_method": "SIFT",
+    "last_modified_time": 1794641879272,
+    "map_match_method": "TemplateMatch",
     "map_name": "Teyvat",
-    "name": "04-妖精绿艾-特普洛绿洲-14个",
+    "name": "01-无智的凝冰体-至冬-新基捷城-3只（冰免）",
     "tags": [],
     "type": "collect",
     "version": "1.0"
   },
   "positions": [
     {
-      "action": "force_tp",
+      "action": "",
       "action_params": "",
       "id": 1,
       "move_mode": "walk",
       "type": "teleport",
-      "x": 3818.4912,
-      "y": 10093.1758
+      "x": 7839.8496,
+      "y": 7592.4531
     },
     {
       "action": "",
       "action_params": "",
       "id": 2,
-      "move_mode": "dash",
-      "type": "path",
-      "x": 3825.1602,
-      "y": 10065.5498
+      "move_mode": "walk",
+      "type": "target",
+      "x": 4374.4746,
+      "y": 9518.7148
     },
     {
-      "action": "",
+      "action": "force_tp",
       "action_params": "",
       "id": 3,
       "move_mode": "walk",
-      "type": "path",
-      "x": 3822.4668,
-      "y": 10094.6992
+      "type": "teleport",
+      "x": 4243.125,
+      "y": 9830.915
     },
     {
       "action": "",
       "action_params": "",
       "id": 4,
-      "move_mode": "walk",
+      "move_mode": "dash",
       "type": "path",
-      "x": 3810.2871,
-      "y": 10104.4883
+      "x": 4284.6328,
+      "y": 9834.0342
     },
     {
       "action": "",
       "action_params": "",
       "id": 5,
-      "move_mode": "walk",
+      "move_mode": "dash",
       "type": "path",
-      "x": 3807.4561,
-      "y": 10104.3271
-    },
-    {
-      "action": "combat_script",
-      "action_params": "wait(0.5)",
-      "id": 6,
-      "move_mode": "walk",
-      "type": "path",
-      "x": 3808.3438,
-      "y": 10104.7578
+      "x": 4331.1719,
+      "y": 9828.3252
     },
     {
       "action": "",
       "action_params": "",
+      "id": 6,
+      "move_mode": "jump",
+      "type": "path",
+      "x": 4350.3965,
+      "y": 9806.957
+    },
+    {
+      "action": "fight",
+      "action_params": "",
       "id": 7,
       "move_mode": "dash",
       "type": "path",
-      "x": 3824.2666,
-      "y": 10148.4414
+      "x": 4359.9297,
+      "y": 9798.2344
     },
     {
       "action": "",
       "action_params": "",
       "id": 8,
-      "move_mode": "dash",
+      "move_mode": "jump",
       "type": "path",
-      "x": 3804.6279,
-      "y": 10161.6543
+      "x": 4373.2227,
+      "y": 9799.29
     },
     {
       "action": "",
       "action_params": "",
       "id": 9,
-      "move_mode": "walk",
+      "move_mode": "dash",
       "type": "path",
-      "x": 3798.6855,
-      "y": 10165.8154
+      "x": 4398.6201,
+      "y": 9799.7119
     },
     {
-      "action": "",
+      "action": "fight",
       "action_params": "",
       "id": 10,
       "move_mode": "dash",
       "type": "path",
-      "x": 3788.5801,
-      "y": 10182.5576
+      "x": 4425.6074,
+      "y": 9794.6465
     },
     {
       "action": "",
       "action_params": "",
       "id": 11,
-      "locked": false,
       "move_mode": "jump",
       "type": "path",
-      "x": 3780.2119,
-      "y": 10178.1855
+      "x": 4400.3086,
+      "y": 9800.4922
     },
     {
       "action": "",
       "action_params": "",
       "id": 12,
-      "move_mode": "walk",
+      "move_mode": "dash",
       "type": "path",
-      "x": 3780.2119,
-      "y": 10178.1855
+      "x": 4393.5664,
+      "y": 9826.3672
     },
     {
       "action": "",
       "action_params": "",
       "id": 13,
-      "move_mode": "walk",
+      "move_mode": "dash",
       "type": "path",
-      "x": 3778.7764,
-      "y": 10180.9668
+      "x": 4398.085,
+      "y": 9848.5098
     },
     {
       "action": "",
@@ -142,35 +141,17 @@
       "id": 14,
       "move_mode": "dash",
       "type": "path",
-      "x": 3779.5059,
-      "y": 10215.4316
+      "x": 4360.8691,
+      "y": 9872.1279
     },
     {
-      "action": "",
+      "action": "fight",
       "action_params": "",
       "id": 15,
       "move_mode": "dash",
       "type": "path",
-      "x": 3767.4199,
-      "y": 10216.1436
-    },
-    {
-      "action": "",
-      "action_params": "",
-      "id": 16,
-      "move_mode": "walk",
-      "type": "path",
-      "x": 3762.5908,
-      "y": 10214.665
-    },
-    {
-      "action": "",
-      "action_params": "",
-      "id": 17,
-      "move_mode": "walk",
-      "type": "path",
-      "x": 3760.7822,
-      "y": 10217.2256
+      "x": 4340.0332,
+      "y": 9906.2246
     }
   ]
 }
